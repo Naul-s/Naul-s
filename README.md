@@ -18,10 +18,10 @@
 
 | | |
 |---|---|
-| **[The Memory Archive](https://github.com/Naul-s/memory-archive)**<br><sub>In development</sub> | A pixel-art visual novel where you run the school lost-and-found and help three students find what they lost. |
+| **[The Pawntom Heist](https://github.com/EwhaKing/The-Pawntom-Heist)**<br><sub>In development</sub> | A co-op stealth game for 1–4 players, built by a team of six. I'm working on the enemy AI. <details><summary>Screenshots</summary><img src="assets/pawntom/title.jpg" width="300"> <img src="assets/pawntom/tutorial.jpg" width="300"> <img src="assets/pawntom/escape.jpg" width="300"></details> |
 | **Project SR**<br><sub>In development</sub> | A 3D four-lane rhythm game with gear shifts, plus its own chart editor. <details><summary>Screenshots</summary><img src="assets/project-sr/play.jpg" width="49%"> <img src="assets/project-sr/select.jpg" width="49%"> <img src="assets/project-sr/title.jpg" width="49%"> <img src="assets/project-sr/result.jpg" width="49%"></details> |
 | **[Floor F](https://github.com/Naul-s/Floor-F)** | An elevator puzzle game where every guest has a lucky and an unlucky number. Made solo in a week for the 2026 Unity Game Jam. [Play](https://naul-ds.itch.io/floor-f) <details><summary>Screenshots</summary><img src="assets/floor-f/nights.gif" width="600"><br><img src="assets/floor-f/lucky_shop.png" width="300"> <img src="assets/floor-f/friday13_rain.jpg" width="300"></details> |
-| **[The Pawntom Heist](https://github.com/EwhaKing/The-Pawntom-Heist)** | A co-op stealth game for 1–4 players, made by a team of six. I worked on the enemy AI. <details><summary>Screenshots</summary><img src="assets/pawntom/title.jpg" width="300"> <img src="assets/pawntom/tutorial.jpg" width="300"> <img src="assets/pawntom/escape.jpg" width="300"></details> |
+| **[The Memory Archive](https://github.com/Naul-s/memory-archive)** | A pixel-art visual novel where you run the school lost-and-found and help three students find what they lost. |
 | **[SlopLens](https://github.com/Naul-s/slop-lens)** | A Claude Code plugin that points out why an AI-made game or website feels like "AI slop". |
 | **[SHELTER](https://github.com/Naul-s/SHELTER)** | A VR zombie survival game for Meta Quest, made by a team of three. <details><summary>Screenshots</summary><img src="assets/shelter/1.jpg" width="300"> <img src="assets/shelter/2.jpg" width="300"></details> |
 | **Snow Removal Master** | A 3D one-stroke puzzle you can play right in the browser. [Play](https://snow-removal-master.vercel.app) |

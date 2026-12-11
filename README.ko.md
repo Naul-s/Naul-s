@@ -18,10 +18,10 @@
 
 | | |
 |---|---|
-| **[추억 보관함](https://github.com/Naul-s/memory-archive)**<br><sub>개발 중</sub> | 유실물 보관함 당번이 되어, 무언가를 잃어버린 세 사람과 함께 그 물건을 찾아가는 픽셀아트 비주얼 노벨입니다. |
+| **[The Pawntom Heist](https://github.com/EwhaKing/The-Pawntom-Heist)**<br><sub>개발 중</sub> | 1~4명이 함께 하는 협동 잠입 게임입니다. 6명이 함께 만들고 있고, 저는 적 AI를 맡고 있습니다. <details><summary>스크린샷</summary><img src="assets/pawntom/title.jpg" width="300"> <img src="assets/pawntom/tutorial.jpg" width="300"> <img src="assets/pawntom/escape.jpg" width="300"></details> |
 | **Project SR**<br><sub>개발 중</sub> | 기어 변속이 들어간 3D 4레인 리듬게임입니다. 채보 에디터도 함께 만들고 있습니다. <details><summary>스크린샷</summary><img src="assets/project-sr/play.jpg" width="49%"> <img src="assets/project-sr/select.jpg" width="49%"> <img src="assets/project-sr/title.jpg" width="49%"> <img src="assets/project-sr/result.jpg" width="49%"></details> |
 | **[Floor F](https://github.com/Naul-s/Floor-F)** | 손님마다 다른 행운·불운의 숫자를 맞춰 가며 엘리베이터를 운전하는 퍼즐 게임입니다. 2026 Unity 게임잼에서 혼자 일주일 동안 만들었습니다. [플레이](https://naul-ds.itch.io/floor-f) <details><summary>스크린샷</summary><img src="assets/floor-f/nights.gif" width="600"><br><img src="assets/floor-f/lucky_shop.png" width="300"> <img src="assets/floor-f/friday13_rain.jpg" width="300"></details> |
-| **[The Pawntom Heist](https://github.com/EwhaKing/The-Pawntom-Heist)** | 1~4명이 함께 하는 협동 잠입 게임입니다. 6명이 만들었고, 저는 적 AI를 맡았습니다. <details><summary>스크린샷</summary><img src="assets/pawntom/title.jpg" width="300"> <img src="assets/pawntom/tutorial.jpg" width="300"> <img src="assets/pawntom/escape.jpg" width="300"></details> |
+| **[추억 보관함](https://github.com/Naul-s/memory-archive)** | 유실물 보관함 당번이 되어, 무언가를 잃어버린 세 사람과 함께 그 물건을 찾아가는 픽셀아트 비주얼 노벨입니다. |
 | **[SlopLens](https://github.com/Naul-s/slop-lens)** | AI로 만든 게임이나 웹사이트가 왜 "AI 슬롭"처럼 느껴지는지 짚어 주는 Claude Code 플러그인입니다. |
 | **[SHELTER](https://github.com/Naul-s/SHELTER)** | Meta Quest용 VR 좀비 서바이벌 게임입니다. 3명이 함께 만들었습니다. <details><summary>스크린샷</summary><img src="assets/shelter/1.jpg" width="300"> <img src="assets/shelter/2.jpg" width="300"></details> |
 | **Snow Removal Master** | 브라우저에서 바로 할 수 있는 3D 한붓그리기 퍼즐입니다. [플레이](https://snow-removal-master.vercel.app) |

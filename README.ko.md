@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| **[추억 보관함](https://github.com/Naul-s/memory-archive)** | 개발 중인 픽셀아트 학원 연애 비주얼 노벨. Unity와 Ink, 원고 약 13,000줄. |
-| **Project SR** | 개발 중인 FMOD 기반 3D 4레인 리듬게임. Steam 출시 목표. <details><summary>스크린샷</summary><img src="assets/project-sr/play.jpg" width="49%"> <img src="assets/project-sr/select.jpg" width="49%"> <img src="assets/project-sr/title.jpg" width="49%"> <img src="assets/project-sr/result.jpg" width="49%"></details> |
-| **[Floor F](https://github.com/Naul-s/Floor-F)** | 2026 Unity Game Jam 출품작, 엘리베이터 퍼즐 시뮬레이션. 1인 1주, 에이전트 8개 병렬 작업. [플레이](https://naul-ds.itch.io/floor-f) <details><summary>스크린샷</summary><img src="assets/floor-f/nights.gif" width="600"><br><img src="assets/floor-f/lucky_shop.png" width="300"> <img src="assets/floor-f/friday13_rain.jpg" width="300"></details> |
-| **[The Pawntom Heist](https://github.com/EwhaKing/The-Pawntom-Heist)** | 1~4인 협동 잠입 게임, 6인 팀. 네트워크 동기화되는 적 AI 담당. <details><summary>스크린샷</summary><img src="assets/pawntom/title.jpg" width="300"> <img src="assets/pawntom/tutorial.jpg" width="300"> <img src="assets/pawntom/escape.jpg" width="300"></details> |
-| **[SlopLens](https://github.com/Naul-s/slop-lens)** | AI로 만든 게임·웹사이트가 왜 "AI 슬롭"처럼 느껴지는지 설명하는 Claude Code 플러그인. |
-| **[SHELTER](https://github.com/Naul-s/SHELTER)** | Meta Quest용 VR 좀비 서바이벌, 3인 팀. <details><summary>스크린샷</summary><img src="assets/shelter/1.jpg" width="300"> <img src="assets/shelter/2.jpg" width="300"></details> |
-| **Snow Removal Master** | 브라우저에서 하는 3D 한붓그리기 퍼즐. [플레이](https://snow-removal-master.vercel.app) |
+| **[추억 보관함](https://github.com/Naul-s/memory-archive)**<br><sub>개발 중</sub> | 유실물 보관함 당번이 되어, 무언가를 잃어버린 세 사람과 함께 그 물건을 찾아가는 픽셀아트 비주얼 노벨입니다. |
+| **Project SR**<br><sub>개발 중</sub> | 기어 변속이 들어간 3D 4레인 리듬게임입니다. 채보 에디터도 함께 만들고 있습니다. <details><summary>스크린샷</summary><img src="assets/project-sr/play.jpg" width="49%"> <img src="assets/project-sr/select.jpg" width="49%"> <img src="assets/project-sr/title.jpg" width="49%"> <img src="assets/project-sr/result.jpg" width="49%"></details> |
+| **[Floor F](https://github.com/Naul-s/Floor-F)** | 손님마다 다른 행운·불운의 숫자를 맞춰 가며 엘리베이터를 운전하는 퍼즐 게임입니다. 2026 Unity 게임잼에서 혼자 일주일 동안 만들었습니다. [플레이](https://naul-ds.itch.io/floor-f) <details><summary>스크린샷</summary><img src="assets/floor-f/nights.gif" width="600"><br><img src="assets/floor-f/lucky_shop.png" width="300"> <img src="assets/floor-f/friday13_rain.jpg" width="300"></details> |
+| **[The Pawntom Heist](https://github.com/EwhaKing/The-Pawntom-Heist)** | 1~4명이 함께 하는 협동 잠입 게임입니다. 6명이 만들었고, 저는 적 AI를 맡았습니다. <details><summary>스크린샷</summary><img src="assets/pawntom/title.jpg" width="300"> <img src="assets/pawntom/tutorial.jpg" width="300"> <img src="assets/pawntom/escape.jpg" width="300"></details> |
+| **[SlopLens](https://github.com/Naul-s/slop-lens)** | AI로 만든 게임이나 웹사이트가 왜 "AI 슬롭"처럼 느껴지는지 짚어 주는 Claude Code 플러그인입니다. |
+| **[SHELTER](https://github.com/Naul-s/SHELTER)** | Meta Quest용 VR 좀비 서바이벌 게임입니다. 3명이 함께 만들었습니다. <details><summary>스크린샷</summary><img src="assets/shelter/1.jpg" width="300"> <img src="assets/shelter/2.jpg" width="300"></details> |
+| **Snow Removal Master** | 브라우저에서 바로 할 수 있는 3D 한붓그리기 퍼즐입니다. [플레이](https://snow-removal-master.vercel.app) |
 
 <details>
 <summary>이전 작업</summary>
@@ -32,10 +32,10 @@
 
 | | |
 |---|---|
-| **Trincle** | 탑다운 픽셀 액션, 6인 팀. <details><summary>스크린샷</summary><img src="assets/trincle/shader.png" width="300"> <img src="assets/trincle/drop.png" width="300"> <img src="assets/trincle/ui-1.jpg" width="300"> <img src="assets/trincle/dialog.png" width="300"></details> |
-| **Music of the Soul** | 온라인 대전 리듬게임 (PlayFab, Photon). <details><summary>스크린샷</summary><img src="assets/music-of-the-soul/title.jpg" width="300"> <img src="assets/music-of-the-soul/play.jpg" width="300"></details> |
-| **실시간 음성번역** | WebGPU로 브라우저 안에서 돌아가는 YouTube·Twitch 실시간 자막. <details><summary>스크린샷</summary><img src="assets/translator/1.png" width="180"> <img src="assets/translator/2.jpg" width="420"></details> |
-| **시각장애인 AI 보조도구** | 라즈베리파이 카메라로 눈앞의 상황을 말로 설명. 해커톤 금상. <details><summary>사진</summary><img src="assets/assistive-device/1.jpg" width="300"> <img src="assets/assistive-device/2.jpg" width="200"></details> |
+| **Trincle** | 6명이 함께 만든 탑다운 픽셀 액션 게임입니다. <details><summary>스크린샷</summary><img src="assets/trincle/shader.png" width="300"> <img src="assets/trincle/drop.png" width="300"> <img src="assets/trincle/ui-1.jpg" width="300"> <img src="assets/trincle/dialog.png" width="300"></details> |
+| **Music of the Soul** | 온라인으로 대결할 수 있는 리듬게임입니다. <details><summary>스크린샷</summary><img src="assets/music-of-the-soul/title.jpg" width="300"> <img src="assets/music-of-the-soul/play.jpg" width="300"></details> |
+| **실시간 음성번역** | YouTube와 Twitch 영상에 실시간 자막을 달아 주는 크롬 확장입니다. 번역은 모두 브라우저 안에서 처리합니다. <details><summary>스크린샷</summary><img src="assets/translator/1.png" width="180"> <img src="assets/translator/2.jpg" width="420"></details> |
+| **시각장애인 AI 보조도구** | 카메라에 보이는 장면을 말로 설명해 주는 라즈베리파이 기기입니다. 해커톤에서 금상을 받았습니다. <details><summary>사진</summary><img src="assets/assistive-device/1.jpg" width="300"> <img src="assets/assistive-device/2.jpg" width="200"></details> |
 
 </details>
 

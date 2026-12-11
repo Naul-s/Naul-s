@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| **[The Memory Archive](https://github.com/Naul-s/memory-archive)** | Pixel-art school romance visual novel, in development. Unity and Ink, about 13,000 lines of script. |
-| **Project SR** | 3D four-lane rhythm game on FMOD, in development for Steam. <details><summary>Screenshots</summary><img src="assets/project-sr/play.jpg" width="49%"> <img src="assets/project-sr/select.jpg" width="49%"> <img src="assets/project-sr/title.jpg" width="49%"> <img src="assets/project-sr/result.jpg" width="49%"></details> |
-| **[Floor F](https://github.com/Naul-s/Floor-F)** | Elevator puzzle sim for the 2026 Unity Game Jam. Solo, one week, 8 agents working in parallel. [Play](https://naul-ds.itch.io/floor-f) <details><summary>Screenshots</summary><img src="assets/floor-f/nights.gif" width="600"><br><img src="assets/floor-f/lucky_shop.png" width="300"> <img src="assets/floor-f/friday13_rain.jpg" width="300"></details> |
-| **[The Pawntom Heist](https://github.com/EwhaKing/The-Pawntom-Heist)** | 1–4 player co-op stealth game, team of 6. I built the networked enemy AI. <details><summary>Screenshots</summary><img src="assets/pawntom/title.jpg" width="300"> <img src="assets/pawntom/tutorial.jpg" width="300"> <img src="assets/pawntom/escape.jpg" width="300"></details> |
-| **[SlopLens](https://github.com/Naul-s/slop-lens)** | Claude Code plugin that explains why an AI-made game or site feels like "AI slop". |
-| **[SHELTER](https://github.com/Naul-s/SHELTER)** | VR zombie survival for Meta Quest, team of 3. <details><summary>Screenshots</summary><img src="assets/shelter/1.jpg" width="300"> <img src="assets/shelter/2.jpg" width="300"></details> |
-| **Snow Removal Master** | One-stroke 3D puzzle in the browser. [Play](https://snow-removal-master.vercel.app) |
+| **[The Memory Archive](https://github.com/Naul-s/memory-archive)**<br><sub>In development</sub> | A pixel-art visual novel where you run the school lost-and-found and help three students find what they lost. |
+| **Project SR**<br><sub>In development</sub> | A 3D four-lane rhythm game with gear shifts, plus its own chart editor. <details><summary>Screenshots</summary><img src="assets/project-sr/play.jpg" width="49%"> <img src="assets/project-sr/select.jpg" width="49%"> <img src="assets/project-sr/title.jpg" width="49%"> <img src="assets/project-sr/result.jpg" width="49%"></details> |
+| **[Floor F](https://github.com/Naul-s/Floor-F)** | An elevator puzzle game where every guest has a lucky and an unlucky number. Made solo in a week for the 2026 Unity Game Jam. [Play](https://naul-ds.itch.io/floor-f) <details><summary>Screenshots</summary><img src="assets/floor-f/nights.gif" width="600"><br><img src="assets/floor-f/lucky_shop.png" width="300"> <img src="assets/floor-f/friday13_rain.jpg" width="300"></details> |
+| **[The Pawntom Heist](https://github.com/EwhaKing/The-Pawntom-Heist)** | A co-op stealth game for 1–4 players, made by a team of six. I worked on the enemy AI. <details><summary>Screenshots</summary><img src="assets/pawntom/title.jpg" width="300"> <img src="assets/pawntom/tutorial.jpg" width="300"> <img src="assets/pawntom/escape.jpg" width="300"></details> |
+| **[SlopLens](https://github.com/Naul-s/slop-lens)** | A Claude Code plugin that points out why an AI-made game or website feels like "AI slop". |
+| **[SHELTER](https://github.com/Naul-s/SHELTER)** | A VR zombie survival game for Meta Quest, made by a team of three. <details><summary>Screenshots</summary><img src="assets/shelter/1.jpg" width="300"> <img src="assets/shelter/2.jpg" width="300"></details> |
+| **Snow Removal Master** | A 3D one-stroke puzzle you can play right in the browser. [Play](https://snow-removal-master.vercel.app) |
 
 <details>
 <summary>Earlier</summary>
@@ -32,10 +32,10 @@
 
 | | |
 |---|---|
-| **Trincle** | Top-down pixel action, team of 6. <details><summary>Screenshots</summary><img src="assets/trincle/shader.png" width="300"> <img src="assets/trincle/drop.png" width="300"> <img src="assets/trincle/ui-1.jpg" width="300"> <img src="assets/trincle/dialog.png" width="300"></details> |
-| **Music of the Soul** | Rhythm game with online versus (PlayFab, Photon). <details><summary>Screenshots</summary><img src="assets/music-of-the-soul/title.jpg" width="300"> <img src="assets/music-of-the-soul/play.jpg" width="300"></details> |
-| **Real-Time Translator** | In-browser live subtitles for YouTube and Twitch on WebGPU. <details><summary>Screenshots</summary><img src="assets/translator/1.png" width="180"> <img src="assets/translator/2.jpg" width="420"></details> |
-| **AI Vision Assistive Device** | Raspberry Pi device that describes the scene for visually impaired users. Hackathon gold. <details><summary>Photos</summary><img src="assets/assistive-device/1.jpg" width="300"> <img src="assets/assistive-device/2.jpg" width="200"></details> |
+| **Trincle** | A top-down pixel action game, made by a team of six. <details><summary>Screenshots</summary><img src="assets/trincle/shader.png" width="300"> <img src="assets/trincle/drop.png" width="300"> <img src="assets/trincle/ui-1.jpg" width="300"> <img src="assets/trincle/dialog.png" width="300"></details> |
+| **Music of the Soul** | A rhythm game with online versus matches. <details><summary>Screenshots</summary><img src="assets/music-of-the-soul/title.jpg" width="300"> <img src="assets/music-of-the-soul/play.jpg" width="300"></details> |
+| **Real-Time Translator** | A Chrome extension that adds live subtitles to YouTube and Twitch, translated entirely in the browser. <details><summary>Screenshots</summary><img src="assets/translator/1.png" width="180"> <img src="assets/translator/2.jpg" width="420"></details> |
+| **AI Vision Assistive Device** | A Raspberry Pi device that tells visually impaired users what its camera sees. Won gold at a hackathon. <details><summary>Photos</summary><img src="assets/assistive-device/1.jpg" width="300"> <img src="assets/assistive-device/2.jpg" width="200"></details> |
 
 </details>
 
